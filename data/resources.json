@@ -1,0 +1,20 @@
+[
+  {
+    "title": "PCB Design Masterclass",
+    "category": "Hardware",
+    "desc": "Learn KiCad from scratch to manufacturing.",
+    "link": "#"
+  },
+  {
+    "title": "Embedded C for Beginners",
+    "category": "Coding",
+    "desc": "Master pointers and memory management.",
+    "link": "#"
+  },
+  {
+    "title": "IoT with ESP32",
+    "category": "IoT",
+    "desc": "Connect your devices to the cloud.",
+    "link": "#"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Autonomous Fire Bot",
+    "img": "https://images.unsplash.com/photo-1555664424-778a69032054?auto=format&fit=crop&w=600&q=80",
+    "desc": "A robot capable of detecting and extinguishing fire autonomously."
+  },
+  {
+    "title": "Smart Mirror AI",
+    "img": "https://images.unsplash.com/photo-1531297461136-82lw9z213288?auto=format&fit=crop&w=600&q=80",
+    "desc": "Mirror that displays weather, news, and recognizes faces."
+  }
+]
